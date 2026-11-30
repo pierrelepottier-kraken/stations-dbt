@@ -1,0 +1,7 @@
+kraken_demo:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('OUTPUT_DIR', '.') }}/stations.duckdb"
+      threads: 1
